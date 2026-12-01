@@ -35,6 +35,8 @@ _All my public work is licensed under the terms of the custom **[PaperNikky Publ
 
 Discord: [papernikky](https://discord.com/users/1277976308244152403) | Email: [nikky@nikky.me](mailto:nikky@nikky.me)
 
+**Do not be scared to contact me if you have questions or issues, I'm always happy to help!**
+
 **Knowledge should not be paywalled.**
 
 </div>
