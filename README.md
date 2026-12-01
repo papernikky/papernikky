@@ -16,7 +16,7 @@ All my work is purely for educational purposes, I claim no liability for any use
 
 My work is quite simple, but supposedly effective.
 
-**[Roblox Offset Guides](https://github.com/lordnikky/Roblox-Offset-Guides-for-educational-purposes)**
+**[Roblox Offset Guides](https://github.com/papernikky/Roblox-Offset-Guides-for-educational-purposes)**
 
 As the name suggests, educational repository on how to find internal Roblox functions.
 <br>
@@ -25,7 +25,7 @@ Bit about me, as already said, not that good at coding, but I like writing guide
 
 Like music, favorite artist is Laufey and Lovejoy.
 
-_All my public work is licensed under the terms of the custom **[LordNikky Public License (LNPL-NC-1.0)](#)**. Please check the LICENSE file in each repository for exact terms._
+_All my public work is licensed under the terms of the custom **[PaperNikky Public License (PNPL-NC-1.0)](#)**. Please check the LICENSE file in each repository for exact terms._
 
 <br>
 
@@ -33,7 +33,7 @@ _All my public work is licensed under the terms of the custom **[LordNikky Publi
 
 ### Contact me
 
-Discord: [lordnikky](https://discord.com/users/1277976308244152403) | Email: [nikky@nikky.me](mailto:nikky@nikky.me)
+Discord: [papernikky](https://discord.com/users/1277976308244152403) | Email: [nikky@nikky.me](mailto:nikky@nikky.me)
 
 **Knowledge should not be paywalled.**
 
